@@ -1,0 +1,16 @@
+ipykernel
+matplotlib
+timeout_decorator
+
+numpy
+scipy
+sympy
+pandas
+networkx
+
+qiskit
+cirq
+pennylane
+bqskit
+mqt.qudits
+git+https://github.com/edyounis/QSweep.git
