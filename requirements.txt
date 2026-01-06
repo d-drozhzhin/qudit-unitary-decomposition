@@ -11,4 +11,4 @@ qiskit
 
 bqskit==1.2.1
 mqt.qudits==0.4.0
-qsweep @ git+https://github.com/edyounis/QSweep.git@b621547797a2759caf57855778ab174160226657
+qsweep @ git+https://github.com/edyounis/QSweep.git@b621547
