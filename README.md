@@ -1,4 +1,4 @@
 # Comparison of single-qudit unitary matrix decomposition produced by existing methods.
 
-Data for https://arxiv.org/abs/2510.25561.
+Data for paper [Drozhzhin, Kiktenko, Fedorov & Nikolaeva](https://www.mdpi.com/1099-4300/28/1/56).
 Source code of method _TAQR_ is available under reasonable request.
